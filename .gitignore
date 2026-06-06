@@ -1,0 +1,29 @@
+# 下载的视频
+videos/
+
+# 帧提取
+frames/
+
+# OCR输出
+output/
+
+# 本地记录
+processed_videos.json
+
+# Python
+__pycache__/
+*.pyc
+*.pyo
+
+# 临时文件
+_out.txt
+_result.txt
+*.tmp
+
+# IDE
+.vscode/
+.idea/
+
+# 系统
+.DS_Store
+Thumbs.db
